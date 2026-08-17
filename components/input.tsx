@@ -2,6 +2,7 @@ export default function Input(props: any) {
     return (
         <input
             type="tel"
+            label={props.label}
             placeholder={props.placeholder}
             value={props.value}
             style={{
