@@ -2,11 +2,11 @@ export default function button(props: any) {
     return (
         <button style={{ 
             backgroundColor: props.color,
-            width: "100%",
+            width: props.width,
             height: "50px",
             borderRadius: "5px",
             border: "none",
-            color: "blue",
+            color: "black",
             fontSize: "16px",
             cursor: "pointer"
         }}>

@@ -1,16 +1,22 @@
+import InputMask from "react-input-mask";
+
 export default function Input(props: any) {
     return (
-        <input
-            type="tel"
-            label={props.label}
-            placeholder={props.placeholder}
-            value={props.value}
-            style={{
-                width: "100%",
-                height: "50px",
-                borderRadius: "5px",
-                fontSize: "16px",
-            }}
-        />
+        <div>
+            <label>
+                <input
+                    type="tel"
+                    placeholder={props.placeholder}
+                    style={{
+                        width: props.width || "100%",
+                        height: "40px",
+                        borderRadius: "5px",
+                        border: "1px solid #ccc",
+                        padding: "0 10px",
+                        fontSize: "16px"
+                    }}
+                />
+            </label>
+        </div>
     );
 }
