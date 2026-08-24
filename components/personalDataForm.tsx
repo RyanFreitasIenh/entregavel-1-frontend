@@ -24,7 +24,7 @@ export default function personalDataForm() {
                     <Input placeholder="Digite seu Celular" type="tel"/>
                 </label>
             </div>
-                <Button width="100%" color="gray">Enviar</Button>
+                <Button type="submit" width="100%" color="gray">Enviar</Button>
         </form>
     );
 }

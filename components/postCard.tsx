@@ -31,7 +31,7 @@ export default function postCard() {
             }}>
             </div>
 
-            <div style={{
+            <ul style={{
                 display: "flex",
                 flexDirection: "row",
                 gap: "5px",
@@ -42,7 +42,7 @@ export default function postCard() {
                 <li style={{ background: "lightgray", padding: "5px 10px", borderRadius: "15px" }}>Tag A</li>
                 <li style={{ background: "lightgray", padding: "5px 10px", borderRadius: "15px" }}>Tag B</li>
                 <li style={{ background: "lightgray", padding: "5px 10px", borderRadius: "15px" }}>Tag C</li>
-            </div>
+            </ul>
 
             <div style={{
                 color: "black",
@@ -61,7 +61,7 @@ export default function postCard() {
                 listStyleType: "none",
             }}>
     
-            <div style={{
+            <ul style={{
                 display: "flex",
                 flexDirection: "row",
                 gap: "200px",
@@ -79,7 +79,7 @@ export default function postCard() {
                 <li style={{
                     display: "flex",
                     flexDirection: "row",}}><img src="https://cdn.iconscout.com/icon/free/png-256/free-comente-logo-icon-svg-download-png-2724645.png?f=webp&w=128" alt="Image 3" style={{ width: "20px", height: "20px" }} />00</li>
-            </div>
+            </ul>
             
             </div>
         </div>
